@@ -61,3 +61,12 @@ In the browser access the address **http://localhost:8080** with the username **
 3. Enter exchange name
 4. Select "direct" exchange **type**
 5. Click the **Add exchange** button
+
+#### 2.4 Binding Exchanges
+
+1. Access the exchange created in the list (in the case "user.dx")
+2. Enter the queue name previously created
+3. Enter a name for the routing key
+4. Click the **Bind** button
+
+
