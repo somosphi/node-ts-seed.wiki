@@ -1,1 +1,1 @@
-Welcome to the node-ts-seed wiki!
+In this wiki you will have more detailed information about the implementation of our solutions. 
